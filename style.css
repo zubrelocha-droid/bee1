@@ -1,0 +1,16 @@
+ #mainnav li{
+    display: inline;
+    text-indent: 30px;
+    padding-left: 100px;
+    padding-top: 35px;
+}
+.price tr:nth-child(2), .price tr:nth-child(4) {
+    background-color: rgba(255, 255, 255, 0.534);
+}
+#mainnav li{
+background-color: yellow;
+}
+.wrapper{
+  margin: 0 auto;
+  width: 1100px;
+}
